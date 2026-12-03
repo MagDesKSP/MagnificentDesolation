@@ -110,11 +110,13 @@ Here's the short version:
 * Lead Developer - Wolf (AKA Exo's Lab), Creator of Minor Planets Expansion
 * Co-Developer - Luna Rose (Whirligig Girl), Creator of Whirligig World 
 * Writer and Contributor - Nik Proxima, Creator of Proxima: A Human Exploration of Mars
+* NearFarScience Plugin Programmer - Hazel Olivia
 ### Playtesters:
 * Beverly
 * Lima Baldwin
 * Vee (Alaygrounds)
 * Mythmars
+* Hazel Olivia
 
 ## Tools:
 MagDes's art assets were painted mostly by hand using the drawing software Krita, Glimpse, and FireAlpaca, using manual drawing tablets. It has been supplemented by procedurally generated noise PQSMods added in runtime by KSP, and by the erosion simulation features in the software Wilbur.

@@ -144,7 +144,7 @@ Here's the short version:
 ### Developers:
 * Lead Developer - Wolf (AKA Exo's Lab), Creator of [Minor Planets Expansion](https://forum.kerbalspaceprogram.com/topic/192848-112x-planet-pack-minor-planets-expansion/)
 * Co-Developer - Luna Rose (Whirligig Girl), [Creator of Whirligig World](https://forum.kerbalspaceprogram.com/topic/166563-112x-whirligig-world-planetary-system-an-absurd-homeworld-in-an-alien-solar-system-01392-maintenance-prerelease/)
-* Writer and Contributor - Nik Proxima, Creator of (Proxima: A Human Exploration of Mars)[https://www.alternatehistory.com/forum/threads/proxima-a-human-exploration-of-mars.520416/]
+* Writer and Contributor - Nik Proxima, Creator of [Proxima: A Human Exploration of Mars](https://www.alternatehistory.com/forum/threads/proxima-a-human-exploration-of-mars.520416/)
 * NearFarScience Plugin Programmer - Hazel Olivia
 ### Playtesters:
 * Beverly

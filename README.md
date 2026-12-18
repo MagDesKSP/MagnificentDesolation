@@ -97,6 +97,7 @@ Haun System:
 * Tilt'Em: https://forum.kerbalspaceprogram.com/topic/231670-112-tiltem-continued-working-planetary-axial-tilt
     * Note: Tilt'Em Continued was made in part using an LLM.
 * KSP3DRings: https://forum.kerbalspaceprogram.com/topic/232124-1125-mariutils/
+* Singularity: https://github.com/LGhassen/Singularity/releases
 
 
 ## Installation Troubleshooting:
